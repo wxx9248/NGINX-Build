@@ -16,7 +16,7 @@
     "policy": "tag"
   },
   "brotli": {
-    "version": "d9152fef1cb6824a82bd04b5d3111ec67c1fd493",
+    "version": "e981b09030e30bde1ef1a692311930e6db87ca65",
     "policy": "branch",
     "branch": "master"
   },
