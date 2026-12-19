@@ -8,7 +8,7 @@
     "policy": "tag"
   },
   "pcre2": {
-    "version": "pcre2-10.49",
+    "version": "pcre2-10.50",
     "policy": "tag"
   },
   "zlib": {
