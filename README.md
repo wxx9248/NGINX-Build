@@ -8,5 +8,5 @@ Automatic custom build of nginx with GitHub Actions
 | libressl | v4.4.1 |
 | pcre2 | pcre2-10.50 |
 | zlib | v1.4 |
-| brotli | e981b09030e30bde1ef1a692311930e6db87ca65 |
+| brotli | 65a7839d0ab8cf69df7da8b2ad8d97f5b479a265 |
 | zstd | 057a7d339af1111d04b5a9ac5ae9b0250d17cd94 |
